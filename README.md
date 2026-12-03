@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Happy-Oven-Day/  
 **Repository:** https://github.com/Chandrasen74/Happy-Oven-Day
 
+![Demo GIF of Happy-Oven-Day](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Happy-Oven-Day](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Happy-Oven-Day` is a HTML/CSS/JavaScript project.
